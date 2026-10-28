@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Public Transport Route Optimization System</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">SPRING BOOT · POSTGRESQL</p>
+    <h1>Public Transport <span>Route Optimization</span></h1>
+    <p class="intro">Starter dashboard for checking the application status and exploring the domain-model API.</p>
+    <div class="status-line"><span id="statusDot" class="dot"></span><span id="statusText">Checking application status…</span></div>
+  </header>
+  <main>
+    <section class="panel">
+      <div class="section-heading"><div><p class="eyebrow">API EXPLORER</p><h2>View saved records</h2></div><button id="refreshBtn" class="secondary">Refresh</button></div>
+      <div class="controls">
+        <label for="resource">Choose a resource</label>
+        <select id="resource">
+          <option value="routes">Routes</option><option value="buses">Buses</option>
+          <option value="drivers">Drivers</option><option value="passengers">Passengers</option>
+          <option value="trips">Trips</option><option value="fare-receipts">Fare receipts</option>
+        </select>
+        <button id="loadBtn" class="primary">Load records</button>
+      </div>
+      <p id="message" class="message" aria-live="polite">Select a resource and load its records.</p>
+      <pre id="records" class="records">No records loaded yet.</pre>
+    </section>
+    <section class="panel">
+      <p class="eyebrow">QUICK REFERENCE</p><h2>CRUD endpoint pattern</h2>
+      <div class="endpoint-list">
+        <p><code>GET /api/{resource}/all</code> — list records</p>
+        <p><code>GET /api/{resource}/{uuid}</code> — get one record</p>
+        <p><code>POST /api/{resource}/save</code> — create a record</p>
+        <p><code>PUT /api/{resource}/update/{uuid}</code> — update a record</p>
+        <p><code>DELETE /api/{resource}/delete/{uuid}</code> — delete a record</p>
+      </div>
+      <p class="note">Use JSON in Postman or another API client to create and update records. This page is a small API explorer, not the finished route-planning interface.</p>
+    </section>
+  </main>
+  <footer>Learning scaffold · Complete the required queries, validations, and business rules from your examination paper.</footer>
+</body>
+</html>
