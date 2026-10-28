@@ -1,0 +1,28 @@
+# Maven / build
+target/
+.tools/
+*.class
+
+# IDEs
+.vscode/.classpath
+.vscode/.project
+.settings/
+.idea/
+*.iml
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-dev.properties
+*.log
+startup-error*.txt
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Duplicate project and generated files
+bin/
+.vscode/
